@@ -27,15 +27,18 @@
 
 ## Exercises
 ### Exercise 1: DC motor with transistor and diode
-- Built the circuit with an NPN transistor (2N2222), a 220/330 ohm resistor and a diode.
-- The direction of the transistor matters when wiring.
-- Controlled the motor with digitalWrite() (on/off) and then analogWrite() (speed via PWM).
-- The motor needs about 100/255 duty cycle to start turning.
-- If it struggles at low speed, a short kick at full duty cycle helps.
+<img width="1179" height="1110" alt="exercise01" src="https://github.com/user-attachments/assets/f44c8068-be48-4693-b012-10c4b6ac5541" />
+
+
+https://github.com/user-attachments/assets/0e8fad18-0964-414f-a963-a0b1439f1f51
+
+
 ### Exercise 2: Potentiometer and button toggle
 - A potentiometer controls the motor speed. map() converts the analog value to the motor's speed range.
 - A button toggles the motor on and off.
-- Keep the button state and the on/off state as two separate variables.
+
 ### Exercise 3: Relay module
 - Wiring: DC+ to Arduino 5V, DC- to Arduino Ground, IN to pin 7.
 - Power ground and motor ground must be connected.
+<img width="2183" height="2911" alt="exercise03" src="https://github.com/user-attachments/assets/385756d2-d378-41be-9d1e-65e0d7a76d1e" />
+
