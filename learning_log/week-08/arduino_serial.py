@@ -11,7 +11,7 @@ import sys
 # For Windows, it should be something like 'COM4'
 # For MacOS or Linux, it should be something like '/dev/ttyUSB0' or '/dev/cu.usbmodem2101'
 # Use check_ports.py to find the correct port
-ARDUINO_PORT = '/dev/cu.usbmodem1101'
+ARDUINO_PORT = '/dev/cu.usbmodem14201'
 
 # Ensure the baud rate matches your Arduino sketch
 
